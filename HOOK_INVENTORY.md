@@ -6,11 +6,11 @@
 |---|---|
 | Plugin name | Ultimate Scrapper |
 | Plugin ID | ultimate-scrapper |
-| Release version | 1.2.5 |
-| Inventory updated | 2026-11-27 |
-| Source revision | v1.2.5 release source |
+| Release version | 1.2.6 |
+| Inventory updated | 2026-12-08 |
+| Source revision | Release runtime/config SHA-256 de918b08a831188e06868536d50ae639261d42a8bab81b56f05cc71b62300495 |
 | D2R build(s) audited | Not validated |
-| D2RLoader SDK / Plugin ABI | PluginSDK 0.4.0 / Plugin ABI 4 |
+| D2RLoader SDK / Plugin ABI | SDK 0.5.0, ABI 5 |
 | Audit status | Complete |
 
 ## Scope and method
@@ -36,3 +36,8 @@ None identified in the current inventory; this is not a compatibility guarantee.
 The shared-event listener and item transaction calls are SDK callbacks/services. The shared installer mutex only coordinates filesystem operations. No direct hook-site changes were made from v0.2.4. No in-game validation was performed for this inventory.
 
 Release 1.2.5 source review: TOML installation completion and configuration mirroring add no native hook, patch, vtable, or OS input-hook targets. Hook-site changes since the previous release: none. Startup completion was checked in the testing environment; the existing native validation limits above still apply.
+
+ABI 5 migration (2026-12-06): source-owned hook sites and expected-byte witnesses are retained from this plugin's own baseline. Rebuilt for D2RLoader 1.4.0-beta. Existing audit limitations remain; in-game verification is pending.
+
+
+Release preparation 2026-12-08: verified against the authoritative repaired source. Native profiles, assembly adapters, interception addresses and expected byte contracts are unchanged. Only the normal-probability Release build is distributed.

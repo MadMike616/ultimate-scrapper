@@ -1,5 +1,5 @@
-## Changes
+# Ultimate Scrapper 1.2.6
 
-- Successful first-run file setup now records a completion token in the plugin TOML and is skipped on later launches.
-- Existing installations and user settings are preserved; unsuccessful setup can be retried.
-- Item tables, cube layouts, and stash layouts track completion separately while button-mode switching continues to work.
+- Update scrapping to Plugin ABI 5 while preserving output modes, ingredient rules and saved configuration.
+
+Windows x64; D2RLoader 1.4.1-beta, Plugin ABI 5. Preserve existing configuration and user data when updating.

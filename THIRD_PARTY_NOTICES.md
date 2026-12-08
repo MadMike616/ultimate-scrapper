@@ -29,8 +29,8 @@ SOFTWARE.
 
 ## D2RLoader PluginSDK
 
-The build uses D2RLoader PluginSDK 0.4.0 (Plugin ABI 4), pinned to commit
-`03a5af9e0feb3f95f95e148e330e01f6635950df`. Its headers and CMake build files
+The build uses D2RLoader PluginSDK 0.5.0 (Plugin ABI 5), pinned to commit
+`8d6bf3633554800f0f870d9ae84fc1935ce223a3`. Its headers and CMake build files
 are fetched during configuration and are not included in this source tree.
 
 MIT License

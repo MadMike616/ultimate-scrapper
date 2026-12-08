@@ -200,7 +200,7 @@ constexpr D2RL::PluginInfo Info{
     .abiVersion = D2RL_PLUGIN_ABI_VERSION,
     .id = PluginId,
     .name = "Ultimate Scrapper",
-    .version = "1.2.5",
+    .version = "1.2.6",
     .author = "MadMike",
     .description = "Transmutes configured input items into runes or configurable custom items.",
     .flags = D2RL::PluginFlags::Client,
@@ -3221,11 +3221,11 @@ auto Initialize(const D2RL::PluginContext* context) -> bool {
     }
     Active.store(true, std::memory_order_release);
     if (Config.activeOutputMode == OutputMode::Runes) {
-        context->LogInfo("UltimateScrapper 1.2.5 is ready in Runes mode.");
+        context->LogInfo("UltimateScrapper 1.2.6 is ready in Runes mode.");
     } else if (Config.activeOutputMode == OutputMode::Custom) {
-        context->LogInfo("UltimateScrapper 1.2.5 is ready in Custom mode.");
+        context->LogInfo("UltimateScrapper 1.2.6 is ready in Custom mode.");
     } else {
-        context->LogInfo("UltimateScrapper 1.2.5 is ready in Both mode; each transmute chooses Runes or Custom with equal probability.");
+        context->LogInfo("UltimateScrapper 1.2.6 is ready in Both mode; each transmute chooses Runes or Custom with equal probability.");
     }
     if (Config.transmuteButtonMode == TransmuteButtonMode::Native) {
         context->LogInfo("UltimateScrapper: Native button mode is active; configured plugin recipes take priority on Convert, and unmatched contents pass to D2R.");

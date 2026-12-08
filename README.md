@@ -1,5 +1,7 @@
 # Ultimate Scrapper
 
+Current release: **1.2.6**. Windows x64; **D2RLoader 1.4.1-beta / Plugin ABI 5**. Built with PluginSDK 0.5.0, pinned to `8d6bf3633554800f0f870d9ae84fc1935ce223a3`. Existing native byte/layout validation remains enabled.
+
 Ultimate Scrapper adds configurable Horadric Cube recipes to D2RLoader. Put the required input items in the cube and use the configured transmute button.
 
 Edit the active mod's **d2rloader/config/ultimate-scrapper.toml** to change settings. Restart D2R for TOML changes to take effect.
@@ -212,7 +214,7 @@ The plugin creates **ultimate-scrapper.toml** if needed. Optional layout example
 
 ## Build
 
-Build requirements: Windows x64, CMake 3.29 or newer, Visual Studio 2022 or newer, and the Windows SDK. CMake fetches D2RLoader PluginSDK 0.4.0 (ABI 4, commit **03a5af9e0feb3f95f95e148e330e01f6635950df**) and TOML++ v3.4.0. To use a local PluginSDK checkout:
+Build requirements: Windows x64, CMake 3.29 or newer, Visual Studio 2022 or newer, and the Windows SDK. CMake fetches D2RLoader PluginSDK 0.5.0 (ABI 5, commit **8d6bf3633554800f0f870d9ae84fc1935ce223a3**) and TOML++ v3.4.0. To use a local PluginSDK checkout:
 
 ~~~powershell
 cmake -S . -B ..\ultimate-scrapper-build -A x64 -DULTIMATE_SCRAPPER_LOCAL_SDK_DIR="<PluginSDK checkout>"
@@ -223,7 +225,7 @@ The `--config Release` option is required for distributed DLLs; do not release a
 
 ## Compatibility and license
 
-Ultimate Scrapper targets Windows x64 and D2RLoader 1.3.1-beta (PluginSDK 0.4.0, ABI 4). It uses loose item tables and can fill in missing files from the mod's shared **basefiles/** folder.
+Ultimate Scrapper targets Windows x64 and D2RLoader 1.4.1-beta (PluginSDK 0.5.0, ABI 5). It uses loose item tables and can fill in missing files from the mod's shared **basefiles/** folder.
 
 The project is licensed under the MIT License. See **LICENSE** and **THIRD_PARTY_NOTICES.md** for third-party notices for TOML++ and the D2RLoader PluginSDK.
 
@@ -235,3 +237,8 @@ After successful first-run setup, the plugin records a completion token in its T
 Completion is recorded separately in `[installation.tables]`, `[installation.cube_layout]`, and `[installation.stash_layout]`. Changing the button mode still updates the relevant layout when needed.
 
 To rerun setup intentionally, close the game and set `complete = false` in the relevant token section (`[installation.tables]` by default).
+
+
+If you redistribute this plugin or a modified version, credit to **MadMike** in your README or release description is appreciated. This credit is optional under the MIT License and is not an additional license condition. MIT's copyright and license notice requirements still apply.
+
+ABI 5 configuration: embedded defaults include `[iht] exclude = false`; existing exclusion choices and settings are retained. A previously absent loader TOML can be created from these defaults on first load.
