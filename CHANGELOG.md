@@ -1,4 +1,6 @@
-# Ultimate Scrapper 1.2.6
+# Changelog
+
+## 1.2.6
 
 - Update scrapping to Plugin ABI 5 while preserving output modes, ingredient rules and saved configuration.
 
